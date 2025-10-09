@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+/* Мои обнуляющие стили для html, надеюсь не против) */
+
+html,
+body {
+	--black: #000;
+	--white: #FFF;
+	--gray-light: #EDEDED;
+	--gray-darken: #6D787A;
+	--blue-primary: #096FFA;
+	--main-font: "Lato", sans-serif;
+	background-color: var(--white);
+
+	font-family: var(--main-font);
+
+	* {
+		margin: 0;
+		padding: 0;
+
+		border: 0;
+	}
+
+	*,
+	*::before,
+	*::after {
+		-moz-box-sizing: border-box;
+		-webkit-box-sizing: border-box;
+		box-sizing: border-box;
+	}
+
+	:focus,
+	:active { outline: none; }
+
+	a,
+	a:visited { text-decoration: none; }
+	a:hover { text-decoration: none; }
+
+	a:focus,
+	a:active { outline: none; }
+
+	nav,
+	footer,
+	header,
+	aside { display: block; }
+
+	input,
+	button,
+	textarea { font-family: inherit; }
+
+	input::-ms-clear { display: none; }
+	button { cursor: pointer; }
+
+	button::-moz-focus-inner {
+		padding: 0;
+
+		border: 0;
+	}
+
+	img { vertical-align: top; }
+
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		font-size: inherit;
+		font-weight: 400;
+	}
+}
+
+#root {
+	display: grid;
+
+	width: 100%;
+	height: 100vh;
+
+	grid-template-columns: 1fr;
+	grid-template-rows: auto 1fr auto;
+}
